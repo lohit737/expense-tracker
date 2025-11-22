@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mouse Events Demo</title>
+  <style>
+    #box {
+      width: 200px;
+      height: 200px;
+      background-color: lightgray;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: bold;
+      user-select: none;
+      border: 2px solid black;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Mouse Events Demo</h2>
+<p>Hover, click, and move your mouse inside the box to see effects.</p>
+
+<div id="box">Try Me!</div>
+
+<script>
+  let box = document.getElementById("box");
+
+  // Mouse over (enter)
+  box.addEventListener("mouseover", function() {
+    box.style.backgroundColor = "lightblue";
+    box.textContent = "Mouse Over / hi";
+  });
+
+  // Mouse out (leave)
+  box.addEventListener("mouseout", function() {
+    box.style.backgroundColor = "lightgray";
+    box.textContent = "Mouse Out /hello";
+  });
+
+  // Mouse move (while moving inside)
+  box.addEventListener("mousemove", function() {
+    box.style.backgroundColor = "yellow";
+    box.textContent = "Mouse Move";
+  });
+
+  // Mouse down (press)
+  box.addEventListener("mousedown", function() {
+    box.style.backgroundColor = "orange";
+    box.textContent = "Mouse Down";
+  });
+
+  // Mouse up (release)
+  box.addEventListener("mouseup", function() {
+    box.style.backgroundColor = "green";
+    box.textContent = "Mouse Up";
+  });
+</script>
+
+</body>
+</html>

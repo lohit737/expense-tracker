@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mouse Events with Event Object</title>
+  <style>
+    #box {
+      width: 200px;
+      height: 200px;
+      background-color: lightgray;
+      text-align: center;
+      line-height: 200px;
+      font-size: 18px;
+      border: 2px solid black;
+      user-select: none;
+    }
+  </style>
+</head>
+<body>
+
+<div id="box">Hover or Click Me</div>
+
+<script>
+  let box = document.getElementById("box");
+
+  box.addEventListener("mouseover", function(event) {
+    box.style.backgroundColor = "lightblue";
+    console.log("Mouse Over:", event.type, "at", event.clientX, event.clientY);
+  });
+
+  box.addEventListener("mousemove", function(event) {
+    box.style.backgroundColor = "yellow";
+    console.log("Mouse Move:", event.type, "at", event.clientX, event.clientY);
+  });
+
+  box.addEventListener("mousedown", function(event) {
+    box.style.backgroundColor = "orange";
+    console.log("Mouse Down Button:", event.button, "at", event.clientX, event.clientY);
+  });
+
+  box.addEventListener("mouseup", function(event) {
+    box.style.backgroundColor = "green";
+    console.log("Mouse Up:", event.type, "at", event.clientX, event.clientY);
+  });
+
+  box.addEventListener("mouseout", function(event) {
+    box.style.backgroundColor = "lightgray";
+    console.log("Mouse Out:", event.type, "at", event.clientX, event.clientY);
+  });
+</script>
+
+</body>
+</html>

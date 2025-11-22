@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>innerHTML vs textContent vs innerText</title>
+</head>
+<body>
+  <h2 id="demo">Hello World</h2>
+
+  <!-- Hidden text for testing -->
+  <p id="hidden">
+    Visible text 
+    <span style="display:none;">(Hidden text)</span>
+  </p>
+
+  <button onclick="testInnerHTML()">Test innerHTML</button>
+  <button onclick="testTextContent()">Test textContent</button>
+  <button onclick="testInnerText()">Test innerText</button>
+
+  <script>
+    function testInnerHTML() {
+      document.getElementById("demo").innerHTML = "<b>Bold Text</b>";
+      alert("innerHTML gives: " + document.getElementById("hidden").innerHTML);
+    }
+
+    function testTextContent() {
+      document.getElementById("demo").textContent = "<b>Plain Text</b>";
+      alert("textContent gives: " + document.getElementById("hidden").textContent);
+    }
+
+    function testInnerText() {
+      document.getElementById("demo").innerText = "<b>Plain Text</b>";
+      alert("innerText gives: " + document.getElementById("hidden").innerText);
+    }
+  </script>
+</body>
+</html>

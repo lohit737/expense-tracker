@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    .content-box {
+      width: 200px;
+      height: 200px;
+      padding: 40px;
+      border: 5px solid red;
+      margin: 20px;
+      box-sizing: content-box; /* Default */
+      background-color: lightblue;
+    }
+
+    .border-box {
+      width: 200px;
+      height: 200px;
+      padding: 40px;
+      border: 5px solid green;
+      margin: 20px;
+      box-sizing: border-box;
+      background-color: lightgreen;
+    }
+  </style>
+</head>
+<body>
+  <h2>Content-Box (Default)</h2>
+  <div class="content-box">200px is just the content</div>
+
+  <h2>Border-Box</h2>
+  <div class="border-box">200px includes padding & border</div>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      height: 1500px;
+      font-family: sans-serif;
+    }
+
+    .box {
+      width: 200px;
+      height: 100px;
+      color: white;
+      padding: 10px;
+      margin-bottom: 20px;
+    }
+
+    .static-box {
+      background-color: gray;
+      position: static;
+    }
+
+    .relative-box {
+      background-color: blue;
+      position: relative;
+      top: 20px;
+      left: 20px;
+    }
+
+    .absolute-container {
+      position: relative;
+      height: 150px;
+      background-color: #ddd;
+    }
+
+    .absolute-box {
+      background-color: green;
+      position: absolute;
+      top: 10px;
+      right: 10px;
+    }
+
+    .fixed-box {
+      background-color: red;
+      position: fixed;
+      top: 10px;
+      right: 10px;
+      z-index: 1000;
+    }
+
+    .sticky-box {
+      background-color: purple;
+      position: sticky;
+      top: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box static-box">Static Position</div>
+
+  <div class="box relative-box">Relative Position (moved)</div>
+
+  <div class="absolute-container">
+    <div class="box absolute-box">Absolute Position (inside container)</div>
+  </div>
+
+  <div class="box sticky-box">Sticky Position (sticks on scroll)</div>
+
+  <div class="box fixed-box">Fixed Position (always top right)</div>
+
+  <p style="margin-top: 400px;">Scroll down to test sticky and fixed positions</p>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Word Counter & Analyzer</title>
+</head>
+<body>
+  <h2>Word Counter & Analyzer</h2>
+  <textarea id="inputText" rows="5" cols="40" placeholder="Type your text here..."></textarea><br><br>
+  <button onclick="analyzeText()">Analyze</button>
+
+  <p id="output"></p>
+
+  <script>
+    function analyzeText() {
+      let text = document.getElementById("inputText").value.trim();
+
+      
+    
+
+      // Split text into words
+      let words = text.split(" ");
+      let wordCount = words.length;
+
+      // Character count
+      let charCountWithSpaces = text.length;
+      let charCountWithoutSpaces = text.replace(/\s+/g, '').length;
+
+      // Longest word
+      let longestWord = "";
+      for (let i = 0; i < words.length; i++) {
+        if (words[i].length > longestWord.length) {
+          longestWord = words[i];
+        }
+      }
+
+      // Display result
+      document.getElementById("output").innerHTML =
+        `<strong>Word Count:</strong> ${wordCount}<br>
+         <strong>Characters (with spaces):</strong> ${charCountWithSpaces}<br>
+         <strong>Characters (without spaces):</strong> ${charCountWithoutSpaces}<br>
+         <strong>Longest Word:</strong> ${longestWord}`;
+    }
+  </script>
+</body>
+</html>

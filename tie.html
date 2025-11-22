@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Word Counter & Analyzer</title>
+</head>
+<body>
+  <p id="output"></p>
+  <script>
+    function analyzeText(store){
+        let a=store.location="San Francisco";
+        let b=store.rating=4.8;
+        let c=store.products["laptop"]["specs"]["ram"]="16GB";
+        let d=delete store["products"]["phone"]["features"]["color"];
+        let e=store["products"]["phone"]["features"]["camera"]="108MP";
+        let f=store.employees.push("David");
+        let g=delete store["products"]["laptop"]["price"];
+        let h=store["products"]["tablet"]={brand:"Apple",price:45000};
+        let i=store["products"]["laptop"]["specs"]["storage"]="1TB";
+        return [store]
+
+    }
+    console.log(analyzeText({
+    name: "TechWorld",
+    location: "New York",
+    products: {
+        laptop: { brand: "HP", price: 55000, specs: { ram: "8GB", storage: "256GB" } },
+        phone: { brand: "Samsung", price: 30000, features: { color: "Blue", battery: "4000mAh" } }
+    },
+    employees: ["Alice", "Bob", "Charlie"]
+}
+));
+    </script>
+</body>
+</html>

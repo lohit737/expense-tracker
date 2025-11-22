@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <p id="para">JavaScript makes DOM manipulation easy and powerful</p>
+
+    <!-- Input box for user -->
+    <input type="text" id="wordInput" placeholder="Enter word to delete">
+    <button onclick="deleteWord()">Delete Word</button>
+
+    <script>
+      function deleteWord() {
+        let p = document.getElementById("para");
+        let input = document.getElementById("wordInput").value.trim(); // word user typed
+
+        if (input === "") {
+          alert("Please enter a word!");
+          return;
+        }
+
+        // Get current text
+        let text = p.textContent;
+
+        // Replace the entered word (only first occurrence)
+        let newText = text.replace(input, "");
+
+        // Update back
+        p.textContent = newText;
+      }
+    </script>
+  </body>
+</html>

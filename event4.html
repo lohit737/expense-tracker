@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Word Counter</title>
+  <style>
+    #message {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+    .error {
+      color: red;
+    }
+    .success {
+      color: green;
+    }
+  </style>
+</head>
+<body>
+  <h2>Word Counter with Limit</h2>
+  <form id="myForm">
+    <textarea id="textInput" rows="5" cols="40" placeholder="Type something..."></textarea>
+    <br><br>
+    <button type="submit">Submit</button>
+  </form>
+  <p id="message" class="success">Word count: 0</p>
+
+  <script>
+    let textInput = document.getElementById("textInput");
+    let message = document.getElementById("message");
+    let form = document.getElementById("myForm");
+
+    function getWordCount() {
+      let words = textInput.value.trim().split(/\s+/).filter(word => word.length > 0);
+      return words.length;
+    }
+
+    // Update word count live
+    textInput.addEventListener("input", function () {
+      let count = getWordCount();
+      if (count > 20) {
+        message.textContent = "Word limit exceeded!";
+        message.className = "error";
+      } else {
+        message.textContent = "Word count: " + count;
+        message.className = "success";
+      }
+    });
+
+    // Handle submit
+    form.addEventListener("submit", function (e) {
+      e.preventDefault(); // stop page refresh
+      let count = getWordCount();
+      if (count > 20) {
+        message.textContent = "Form not submitted! Word limit exceeded.";
+        message.className = "error";
+      } else {
+        message.textContent = "Form submitted successfully!";
+        message.className = "success";
+      }
+    });
+  </script>
+</body>
+</html>

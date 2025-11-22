@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Word Counter & Analyzer</title>
+</head>
+<body>
+  <p id="output"></p>
+  <script>
+    function analyzeText(str) {
+        let b=str.filter((num)=>num.category==="Electronics")
+        let c=b.filter((totalCost)=>(totalCost.price*totalCost.quantity)>1500);
+        let d=c.filter((num)=>num.quantity>1);
+        str.push({ id: 6, product: "Tablet", price: 500, quantity: 2, category: "Electronics" });
+        let e=str.splice(4,1);
+        let f=c.map((num)=>num.product+", totalCost="+(num.price*num.quantity));
+        return [c,d,str,e,f];
+    }
+
+    console.log(analyzeText([{ id: 1, product: "Laptop", price: 1200, quantity: 2, category: "Electronics" },
+  { id: 2, product: "Phone", price: 800, quantity: 1, category: "Electronics" },
+  { id: 3, product: "Shirt", price: 40, quantity: 3, category: "Clothing" },
+  { id: 4, product: "Shoes", price: 60, quantity: 2, category: "Clothing" },
+  { id: 5, product: "Book", price: 15, quantity: 4, category: "Books" }
+]));
+  </script>
+</body>
+</html>

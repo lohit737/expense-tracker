@@ -1,0 +1,30 @@
+<button id="btn">Click Me</button>
+<input type="text" id="box" placeholder="Type something">
+<p id="output"></p>
+
+<script>
+let btn = document.getElementById("btn");
+let box = document.getElementById("box");
+let output = document.getElementById("output");
+
+// Mouse event
+btn.addEventListener("click", () => {
+  btn.style.backgroundColor = "red";
+  output.textContent = "Button Clicked!";
+});
+
+// Keyboard event
+box.addEventListener("keyup", (e) => {
+  output.textContent = "You typed: " + e.target.value;
+});
+
+// Form-like input event
+box.addEventListener("input", () => {
+  console.log("Value changed: " + box.value);
+});
+
+// Window resize
+window.addEventListener("resize", () => {
+  console.log("Window resized: " + window.innerWidth + "px");
+});
+</script>

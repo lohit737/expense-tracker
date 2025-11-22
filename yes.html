@@ -1,0 +1,44 @@
+<form id="loginForm">
+  <input type="text" id="username" placeholder="Enter username">
+  <input type="password" id="password" placeholder="Enter password">
+  <button type="submit">Login</button>
+</form>
+<p id="msg"></p>
+
+<script>
+let form = document.getElementById("loginForm");
+let username = document.getElementById("username");
+let password = document.getElementById("password");
+let msg = document.getElementById("msg");
+
+// 1️⃣ Handle submit
+form.addEventListener("submit", function(event) {
+  event.preventDefault(); // stop refresh
+
+  if (username.value === "" || password.value === "") {
+    msg.textContent = "❌ Please fill all fields!";
+    msg.style.color = "red";
+  } else {
+    msg.textContent = "✅ Login successful!";
+    msg.style.color = "green";
+  }
+});
+
+// 2️⃣ Handle typing (input event)
+username.addEventListener("input", function() {
+  msg.textContent = "Typing...";
+  msg.style.color = "blue";
+});
+password.addEventListener("input", function() {
+  msg.textContent = "Typing...";
+  msg.style.color = "blue";
+});
+
+// 3️⃣ Handle blur (when input loses focus)
+username.addEventListener("blur", function() {
+  msg.textContent = "";
+});
+password.addEventListener("blur", function() {
+  msg.textContent = "";
+});
+</script>

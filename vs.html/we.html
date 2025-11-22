@@ -1,0 +1,249 @@
+
+<html>
+<head>
+    <title>Web Page</title>
+    <style>
+        .container{
+            width:400px;
+            margin: 0 auto;
+            padding: 20px;
+            border: 1px solid red;
+            border-radius: 10px;
+           
+
+        }
+        .item {
+            position: relative; /* Make this the reference for absolute */
+        }
+        .item img{
+            width:380px;
+            height:200px;
+            border-radius: 20px;;
+            
+
+        }
+        .child{
+            position:absolute;
+            bottom:20px;
+            left:0;
+            width:110px;
+            height:60px;
+            color:white;
+            font-size: small;
+            background-color:blue;
+            padding:5px;
+        }
+        .childe{
+            position:absolute;
+            bottom:8px;
+            right:30px;
+            width:50px;
+            height:20px;
+            padding: 3px;
+            color:black;
+            background-color: white;
+            border-radius: 8px;
+        }
+        .childen{
+            position :relative;
+
+        }
+        .childen img{
+            width:400px;
+            height:250px;
+            border-radius: 20px;
+            
+        }
+        .childer{
+            position:absolute;
+            bottom: 75px;
+            left: 70px;
+            width: 250px;
+            height:20px;
+            color:white;
+            font-size: larger;
+            font-weight: bolder;
+
+        }
+        .childerr{
+            position:absolute;
+            bottom: 50px;
+            left:0;
+            width:100%;
+            height:20px;
+            color:white
+
+        }
+        .explore{
+            position:absolute;
+
+            bottom:5px;
+            width:100px;
+            height:20px;
+            color:black;
+            background-color: white;
+            padding: 3px;
+            left:130px;
+            border-radius: 10px;
+        }
+        .zoom{
+            position:relative;
+
+
+        }
+        .zoom img{
+            width:100%;
+            height:auto;
+            border-radius: 20px;
+        }
+        .titile{
+            font-size: 40px;
+            font-weight: bolder;
+            color:white;
+            position:absolute;
+            bottom:50%;
+            left:30%;
+        }
+        .title{
+            font-size: 20px;
+            font-weight:normal;
+            color:white;
+            position:absolute;
+            bottom:45%;
+            left:10%;
+        }
+        .input-style{
+            padding:10px;
+            width:100px;
+            height:20px;
+            border:1px solid white;
+            left:10%;
+            bottom:40%;
+            position:absolute;
+
+        }
+        .hero {
+            background-image: url('https://wallpaperaccess.com/full/1972917.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 300px;
+            width:500px;
+            margin: 0 auto;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin: 0;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin: 10px 0;
+        }
+
+        .search-bar {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .search-bar select,
+        .search-bar input {
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            margin: 0 5px;
+            width: 200px;
+        }
+
+        .profile-card {
+            margin: 50px auto;
+            max-width: 400px;
+            background: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .profile-header {
+            height: 120px;
+            background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb');
+            background-size: cover;
+        }
+
+        .profile-pic {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-top: -50px;
+            border: 4px solid white;
+        }
+
+        .profile-card h2 {
+            margin: 10px 0 5px 0;
+            font-size: 24px;
+        }
+
+        .profile-card p {
+            color: gray;
+            margin: 0 0 20px 0;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item">
+            <img src="https://wallpaperaccess.com/full/1972917.jpg" alt="Image">
+            <p class="child"> 50% OFF up to 100</p>
+            <p class="childe">38 min</p>
+        </div>
+
+        <p style="font-size: large; font-weight: bolder;">Center Point Restaurant</p>
+        <p>North Indian, Chinese</p>
+        <hr>
+        <p style="color:grey;">Follows all Max Safety measures to ensure your food is safe</p>
+
+    </div>
+    <div class="container">
+        <div class="childen">
+            <img src="https://wallpaperaccess.com/full/3068309.jpg" alt="Image">
+            <p class="childer"> Explore the diversities in Bali</p>
+            <p class="childerr"> Lorem ipsum dolor sit amet consectetur adipiscing elit.Dolor sit amet consectetur adipiscing elit.</p>
+            <p  class="explore">Explore Now</p>
+        </div>
+    </div>
+    <div class="hero">
+        <div class="hero-content">
+            <h1>zomato</h1>
+            <p>Discover the best food & drinks in Lucknow</p>
+            <div class="search-bar">
+                <select>
+                    <option>Lucknow</option>
+                    <option>Bali</option>
+                </select>
+                <input style="width:260px" type="text" placeholder="Search for restaurant, cuisine or a dish">
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="profile-card">
+        <div class="profile-header"></div>
+        <img class="profile-pic" src="https://w0.peakpx.com/wallpaper/256/920/HD-wallpaper-master-thalapathy-thalapathy-vijay-vijay-vijay-thalapathy.jpg" alt="Profile Picture">
+        <h2>Ashish Shukla</h2>
+        <p>Founder & CEO at Codekaro</p>
+    </div>
+</body>
+</html>

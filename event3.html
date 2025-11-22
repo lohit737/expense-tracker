@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Layout Comparison</title>
+  <style>
+    /* Common style for all boxes */
+    .box {
+      width: 80px;
+      height: 80px;
+      background: lightblue;
+      border: 2px solid navy;
+      margin: 5px;
+      text-align: center;
+      line-height: 80px;
+      font-weight: bold;
+    }
+
+    /* BLOCK: stack vertically */
+    .block .box {
+      display: block;
+    }
+
+    /* INLINE: flow like text (ignores width/height) */
+    .inline .box {
+      display: inline;
+      width: auto;   /* ignored by inline */
+      height: auto;  /* ignored by inline */
+      line-height: normal;
+      padding: 5px;
+      background: lightgreen;
+    }
+
+    /* INLINE-BLOCK: side by side but keeps box size */
+    .inline-block .box {
+      display: inline-block;
+    }
+
+    /* FLEX: flexible row */
+    .flex {
+      display: flex;
+      gap: 10px;
+    }
+
+    /* GRID: rows & columns */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 100px);
+      gap: 50px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Block vs Inline vs Inline-block vs Flex vs Grid</h1>
+
+  <h2>Block Example</h2>
+  <div class="block">
+    <div class="box">A</div>
+    <div class="box">B</div>
+    <div class="box">C</div>
+  </div>
+
+  <h2>Inline Example</h2>
+  <div class="inline">
+    <span class="box">A</span>
+    <span class="box">B</span>
+    <span class="box">C</span>
+  </div>
+
+  <h2>Inline-block Example</h2>
+  <div class="inline-block">
+    <div class="box">A</div>
+    <div class="box">B</div>
+    <div class="box">C</div>
+  </div>
+
+  <h2>Flex Example</h2>
+  <div class="flex">
+    <div class="box">A</div>
+    <div class="box">B</div>
+    <div class="box">C</div>
+  </div>
+
+  <h2>Grid Example</h2>
+  <div class="grid">
+    <div class="box">A</div>
+    <div class="box">B</div>
+    <div class="box">C</div>
+    <div class="box">D</div>
+  </div>
+</body>
+</html>
